@@ -4,6 +4,7 @@
 .vscode/
 #Cache folder
 .alcache/
+.main.py
 #Symbols folder
 .alpackages/
 #Snapshots folder
